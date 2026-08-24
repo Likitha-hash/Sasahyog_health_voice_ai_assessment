@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.card {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.header p {
+  color: #666;
+}
+
+.connection {
+  color: #d33;
+  font-weight: bold;
+}
+
+.connection.online {
+  color: #16853b;
+}
+
+.status {
+  margin: 25px 0;
+  padding: 15px;
+  background: #f2f5f8;
+  border-radius: 10px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 13px 22px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.start {
+  background: #1769aa;
+  color: white;
+}
+
+.record {
+  background: #16853b;
+  color: white;
+}
+
+.stop {
+  background: #e69500;
+  color: white;
+}
+
+.end {
+  background: #c62828;
+  color: white;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.conversation {
+  margin-top: 20px;
+}
+
+.conversation h2,
+.report h2 {
+  margin-bottom: 15px;
+}
+
+.empty {
+  color: #777;
+}
+
+.message {
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.message p {
+  margin: 7px 0 0;
+  line-height: 1.5;
+}
+
+.message.assistant {
+  background: #eef5ff;
+}
+
+.message.user {
+  background: #eef9f0;
+}
+
+.report {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 12px;
+}
+
+.report pre {
+  white-space: pre-wrap;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.disclaimer {
+  font-size: 13px;
+  color: #777;
+  border-top: 1px solid #ddd;
+  padding-top: 12px;
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 15px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .header {
+    flex-direction: column;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
